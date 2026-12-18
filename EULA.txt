@@ -1,0 +1,135 @@
+================================================================================
+ACCESSLENS — END USER LICENCE AGREEMENT (UK B2B TERMS v1.0)
+Binary Crafts Limited (Company No. 11313870, Registered in England & Wales,
+trading as BinaryCrafts)
+================================================================================
+
+BY INSTALLING, COPYING, OR EXECUTING ACCESSLENS ("THE SOFTWARE"), YOU ("THE
+CUSTOMER", ACTING IN THE COURSE OF BUSINESS) AGREE TO BE BOUND BY THESE TERMS
+WITH BINARY CRAFTS LIMITED (COMPANY NO. 11313870, TRADING AS BINARYCRAFTS)
+("THE LICENSOR").
+
+1. LICENCE GRANT, TIERS & SCOPE OF USE
+   All paid editions are B2B licences governed by the signed entitlement metadata
+   in the offline ECDSA licence key.
+
+   1.1 Community Edition (Free):
+       Permits interactive Desktop NTFS scanning up to five hundred (500) folders
+       per scan, permission tree inspection, security risk summaries, effective-
+       access reverse lookup, basic CSV export, and the --demo CLI sandbox.
+       Unlimited deep scans, HTML Compliance Reports, and headless CLI scheduled
+       automation are not included.
+
+   1.2 14-Day Evaluation ("Trial") Edition (Free, Time-Limited):
+       Grants unlimited interactive Desktop Workbench scanning, nested group
+       expansion, snapshot drift diffs, HTML/CSV/JSON reports, and headless CLI
+       automation for fourteen (14) inclusive UTC calendar days (IssuedOn through
+       IssuedOn + 13 days) strictly for internal technical evaluation. Reports
+       are marked evaluationOnly=true and exclude paid organisational compliance
+       evidence metadata (licenseId). Trial keys have no perpetual fallback and
+       no grace period.
+
+   1.3 Desktop Pro Edition (Individual, Perpetual Fallback):
+       Grants one (1) named individual operator unlimited interactive Desktop
+       Workbench NTFS & Active Directory permissions auditing, nested group
+       expansion, offboarding reverse-lookup, snapshot drift comparison, and
+       HTML/CSV/JSON Compliance Reports strictly for the Customer's own internal
+       systems. Desktop Pro does NOT cover headless CLI scheduled automation or
+       commercial auditing services for third-party clients.
+       Perpetual Fallback: Desktop Pro includes twelve (12) months of software
+       updates. Any release built on or before the signed UpdatesThrough date
+       remains usable permanently offline; optional update renewal unlocks newer
+       builds.
+
+   1.4 Team / Scheduled Audit Edition (Annual Organisational Subscription):
+       Grants one (1) legal entity (excluding affiliates or external clients)
+       Desktop Workbench and unlimited internal headless Windows CLI automation
+       (scheduled scans, drift diffs, policy exit codes) for up to the signed
+       MaxCoveredUsers allowance (base tier: 15 covered users; automation service
+       accounts do not count separately). Annual subscription with a thirty (30)-
+       day operational grace period after ValidThrough (operational grace applies
+       strictly to builds released on or before UpdatesThrough; newer releases
+       require renewal); no perpetual fallback on annual entitlements. Community
+       read-only inspection (up to 500 folders) remains available after expiry.
+
+   1.5 MSP / Consultant Edition (Annual Multi-Client Subscription):
+       Grants one (1) consulting, audit, or managed-service provider up to the
+       signed operator limit (default: 5 named operators) commercial rights to
+       execute the Software and deliver NTFS/AD permission audit reports for up
+       to the signed MaxClientOrganizations limit (default: 5 active client
+       organisations per annual term). Clients operating the Software directly
+       require their own licence. Annual subscription with a thirty (30)-day
+       operational grace period (existing builds <= UpdatesThrough only); no
+       perpetual fallback.
+
+   1.6 Contractual Scope (Zero Telemetry):
+       Because AccessLens executes 100% offline with zero phone-home telemetry,
+       named-operator, covered-user, and active-client-organisation allowances
+       are attested and enforced contractually rather than via remote user
+       tracking.
+
+2. SUPPORT & STANDARD TERMS POLICY
+   - Community and Desktop Pro are self-serve editions supported via published
+     documentation and issue tracking, with no guaranteed response SLA.
+   - Team / Scheduled Audit includes best-effort asynchronous UK engineering
+     email support during UK business hours for the Customer's operators.
+   - MSP / Consultant includes best-effort asynchronous UK engineering email
+     support strictly for the Consultant's named operators (end clients must
+     contact the Consultant directly rather than Binary Crafts Limited).
+   - Self-serve editions are offered strictly on these standard published terms
+     and do not include bespoke vendor security questionnaires, custom legal
+     redlines, or custom SLAs.
+
+3. CUSTOMER RESPONSIBILITIES (READ-ONLY AUDITING & COMPLIANCE)
+   AccessLens is strictly read-only and does not modify NTFS ACLs or Active
+   Directory objects. You agree that YOU ARE SOLELY RESPONSIBLE FOR:
+   (a) Ensuring you hold authorisation to scan target file servers, UNC shares,
+       and Active Directory domains;
+   (b) Securing exported HTML, CSV, and JSON permission snapshots, which reflect
+       internal folder structures, group hierarchies, and account names;
+   (c) Assessing whether audit outputs satisfy Cyber Essentials Plus, ISO 27001,
+       SOC 2, UK GDPR, or other regulatory duties with your own security or legal
+       advisers. AccessLens is a technical auditing utility, not legal advice or
+       a compliance certification.
+
+4. NO WARRANTY ("AS IS")
+   To the maximum extent permitted by English law, the Software is provided
+   "AS IS" and "AS AVAILABLE" without warranty of any kind, whether express,
+   implied, or statutory (including implied warranties of satisfactory quality,
+   fitness for a particular purpose, or non-infringement).
+
+5. LIMITATION OF LIABILITY
+   5.1 Nothing in this Agreement limits or excludes liability for:
+       (a) death or personal injury caused by negligence;
+       (b) fraud or fraudulent misrepresentation; or
+       (c) any other liability that cannot legally be excluded or limited under
+           English law.
+   5.2 Subject to clause 5.1, Binary Crafts Limited shall NOT be liable for any:
+       loss of profits, loss of business, loss or corruption of data, business
+       interruption, regulatory fines or penalties, or indirect/consequential
+       losses.
+   5.3 Subject to clause 5.1, Binary Crafts Limited's total aggregate liability in
+       contract, tort (including negligence), breach of statutory duty, or
+       otherwise arising out of or in connection with the Software shall not
+       exceed the greater of:
+       (a) the total licence fees paid by the Customer for the Software (whether
+           paid directly to Binary Crafts Limited or via an authorised Merchant
+           of Record or reseller) during the twelve (12) months immediately
+           preceding the event giving rise to the claim, or—for perpetual-
+           fallback use after an update window has elapsed—the licence fee paid
+           for the Customer's most recent paid licence term; or
+       (b) £50 GBP.
+
+6. INTELLECTUAL PROPERTY & RESTRICTIONS
+   Binary Crafts Limited retains all intellectual property rights in the Software.
+   You may not resell, sublicense, share paid keys outside your licensed scope,
+   circumvent licence verification, or remove licence attribution from reports.
+
+7. PRIVACY & ZERO TELEMETRY
+   AccessLens runs 100% locally and sends zero file paths, ACLs, Active Directory
+   data, licence keys, or usage telemetry to Binary Crafts Limited. Optional
+   opt-in update checks fetch only a static public version manifest.
+
+8. GOVERNING LAW & JURISDICTION
+   This Agreement is governed by the laws of England and Wales, and the courts
+   of England and Wales shall have exclusive jurisdiction.

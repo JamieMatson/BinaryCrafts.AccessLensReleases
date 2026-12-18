@@ -1,0 +1,31 @@
+name: AccessLens Scheduled NTFS Permissions Audit (Self-Hosted Windows Runner)
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  ntfs-audit:
+    runs-on: [self-hosted, windows]
+    steps:
+      - name: Verify AccessLens CLI & Offline Licence
+        shell: pwsh
+        env:
+          ACCESSLENS_LICENSE_KEY: ${{ secrets.ACCESSLENS_LICENSE_KEY }}
+        run: |
+          .\accesslens.exe license --status --json
+
+      - name: Run Read-Only NTFS & AD Audit
+        shell: pwsh
+        env:
+          ACCESSLENS_LICENSE_KEY: ${{ secrets.ACCESSLENS_LICENSE_KEY }}
+        run: |
+          .\accesslens.exe scan --path "\\FS01\Shares" --depth 8 --out-json current.accesslens.json --out-html audit.html --fail-on-risk high
+
+      - name: Upload HTML Audit Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accesslens-audit-report
+          path: audit.html

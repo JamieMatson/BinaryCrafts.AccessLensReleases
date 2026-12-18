@@ -1,0 +1,6 @@
+291c360477445e51a1853b2c6f0b06f9a1927d95bb2b273723f74c94a5d75c5f  AccessLens-1.0.0-win-x64-lightweight.zip  (0.63 MB)
+dfb4cddce6b416ecac96069586d128b29132fc096e6dc62ed13fb4a44d04faa9  AccessLens-1.0.0-win-x64-standalone.zip  (87.36 MB)
+be9c0ddab4bf768aec791b9e4459206202156d98ea9037f1c7b688475433505f  AccessLens-1.0.0-win-x64-lightweight\AccessLens.Wpf.exe  (0.6 MB)
+4e332e6a657437cc5717391fadeca43e1c6e324bc9d31de54f262fc205c81cb8  AccessLens-1.0.0-win-x64-lightweight\accesslens.exe  (0.89 MB)
+1d880fbe3a77b4303c418f2c5964a3a0372ee744c972d5d917f8316d60338aa0  AccessLens-1.0.0-win-x64-standalone\AccessLens.Wpf.exe  (61.95 MB)
+6cd13eadeaca71624a25976f622ecea32f440036d2f87a308bcdbc4f730550b8  AccessLens-1.0.0-win-x64-standalone\accesslens.exe  (36.06 MB)
